@@ -1,4 +1,4 @@
-### Hi, I'm Shrushti Nikam 👋
+Hi, I'm Shrushti Nikam 👋
 
 Welcome to my technical blog! I am a Computer Science student and technical writer passionate about breaking down complex algorithms into clear, intuitive math and runnable Python code.
 
