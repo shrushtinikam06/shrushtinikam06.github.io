@@ -38,7 +38,7 @@ For a dataset **S** with positive (**p₊**) and negative (**p₋**) proportions
 ### B. Information Gain (Measuring Purity Improvement)
 **Information Gain (IG)** measures how much a feature reduces entropy after splitting the dataset. The feature with the **highest Information Gain** becomes the decision node.
 
-> **Gain(S, A) = Entropy(S) - Σ [ (|Sᵥ| / |S|) × Entropy(Sᵥ) ]**
+> **Gain(S, A) = Entropy(S) - Σ [ (Sᵥ / S) × Entropy(Sᵥ) ]**
 
 ---
 
