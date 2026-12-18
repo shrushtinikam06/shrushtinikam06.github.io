@@ -61,7 +61,7 @@ First, calculate the average (mean) for both X and Y:
 ### Step 2: Calculate Deviations
 Next, find how far each data point deviates from its mean (X - X̄ and Y - Ȳ):
 
-| Diameter (X) | Price (Y) | X - X̄ | Y - Ȳ | \((X - \bar{X})(Y - \bar{Y})\) | \((X - \bar{X})^2\) |
+| Diameter (X) | Price (Y) | X - X̄ | Y - Ȳ | \[(X - \bar{X})(Y - \bar{Y})\] | \[(X - \bar{X})^2\] |
 |---|---|---|---|---|---|
 | 8 | 10 | 8 - 10 = -2 | 10 - 13 = -3 | (-2)(-3) = 6 | (-2)² = 4 |
 | 10 | 13 | 10 - 10 = 0 | 13 - 13 = 0 | (0)(0) = 0 | (0)² = 0 |
