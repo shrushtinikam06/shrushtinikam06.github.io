@@ -32,7 +32,7 @@ Regression models how a **dependent variable (Y)**—the target we want to predi
 
 When that relationship follows a straight line, we represent it with the standard linear equation:
 
-\[Y = mX + b\]
+$$Y = mX + b$$
 
 Where:
 * **Y** = Dependent variable (predicted value)
@@ -54,14 +54,14 @@ Suppose we want to predict the **Price (Y)** of a pizza based on its **Diameter 
 ### Step 1: Find the Means
 First, calculate the average (mean) for both X and Y:
 
-\[\bar{X} = \frac{8 + 10 + 12}{3} = 10\]
+$$\bar{X} = \frac{8 + 10 + 12}{3} = 10$$
 
-\[\bar{Y} = \frac{10 + 13 + 16}{3} = 13\]
+$$\bar{Y} = \frac{10 + 13 + 16}{3} = 13$$
 
 ### Step 2: Calculate Deviations
 Next, find how far each data point deviates from its mean (X - X̄ and Y - Ȳ):
 
-| Diameter (X) | Price (Y) | X - X̄ | Y - Ȳ | \[(X - \bar{X})(Y - \bar{Y})\] | \[(X - \bar{X})^2\] |
+| Diameter (X) | Price (Y) | X - X̄ | Y - Ȳ | (X - X̄)(Y - Ȳ) | (X - X̄)² |
 |---|---|---|---|---|---|
 | 8 | 10 | 8 - 10 = -2 | 10 - 13 = -3 | (-2)(-3) = 6 | (-2)² = 4 |
 | 10 | 13 | 10 - 10 = 0 | 13 - 13 = 0 | (0)(0) = 0 | (0)² = 0 |
@@ -71,20 +71,20 @@ Next, find how far each data point deviates from its mean (X - X̄ and Y - Ȳ):
 ### Step 3: Solve for Slope (m) and Intercept (b)
 Using the Ordinary Least Squares (OLS) formulas, we calculate the slope m:
 
-\[m = \frac{\Sigma (X - \bar{X})(Y - \bar{Y})}{\Sigma (X - \bar{X})^2} = \frac{12}{8} = 1.5\]
+$$m = \frac{\Sigma (X - \bar{X})(Y - \bar{Y})}{\Sigma (X - \bar{X})^2} = \frac{12}{8} = 1.5$$
 
 A slope of **1.5** means that for every 1-inch increase in diameter, the pizza price increases by **\$1.50**.
 
 Now, plug m, X̄, and Ȳ into the line equation to solve for the intercept b:
 
-\[b = \bar{Y} - (m \times \bar{X})\]
+$$b = \bar{Y} - (m \times \bar{X})$$
 
-\[b = 13 - (1.5 \times 10) = 13 - 15 = -2\]
+$$b = 13 - (1.5 \times 10) = 13 - 15 = -2$$
 
 ### Step 4: Make a Prediction
 Our trained linear model is now **Y = 1.5X - 2**. If a customer orders a **20-inch pizza** (X = 20), we can predict its price:
 
-\[Y = 1.5(20) - 2 = 30 - 2 = 28\]
+• $$Y = 1.5(20) - 2 = 30 - 2 = 28$$
 
 The predicted price for a 20-inch pizza is **\$28**.
 
